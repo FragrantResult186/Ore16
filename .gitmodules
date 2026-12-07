@@ -1,0 +1,6 @@
+[submodule "libs/ChunkSampler"]
+	path = libs/ChunkSampler
+	url = https://github.com/FragrantResult186/ChunkSampler.git
+[submodule "libs/cubiomes-bedrock"]
+	path = libs/cubiomes-bedrock
+	url = https://github.com/FragrantResult186/cubiomes-bedrock.git

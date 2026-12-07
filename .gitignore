@@ -1,0 +1,5 @@
+/build/
+/place
+/verify
+*.exe
+/[0-9]*.txt
